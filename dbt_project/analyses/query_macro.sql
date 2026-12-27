@@ -1,0 +1,1 @@
+select {{macro_1(10,5)}} as tot
